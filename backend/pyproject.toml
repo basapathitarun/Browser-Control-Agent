@@ -1,0 +1,18 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.71.0",
+    "fastapi>=0.119.1",
+    "openai>=2.6.0",
+    "playwright>=1.55.0",
+    "pydantic>=2.12.3",
+    "python-multipart>=0.0.20",
+    "selenium>=4.37.0",
+    "uvicorn[standard]>=0.38.0",
+    "webdriver-manager>=4.0.2",
+    "websockets>=15.0.1",
+]
